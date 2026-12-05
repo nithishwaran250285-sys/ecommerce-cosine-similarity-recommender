@@ -11,3 +11,4 @@ pip install -r requirements.txt
 python src/preprocess_and_train.py
 python src/evaluate.py
 streamlit run app.py
+```
